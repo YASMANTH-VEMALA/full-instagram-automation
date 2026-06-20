@@ -15,6 +15,10 @@ services:
         fromDatabase:
           name: instagram-clipper-db
           property: connectionString
+      - key: DIRECT_URL
+        fromDatabase:
+          name: instagram-clipper-db
+          property: connectionString
       - key: SUPABASE_URL
         sync: false
       - key: SUPABASE_SERVICE_ROLE_KEY
@@ -25,9 +29,27 @@ services:
         sync: false
       - key: AUTH_SECRET
         sync: false
+      - key: APP_URL
+        sync: false
       - key: APP_USER_EMAIL
         value: admin@clipping.com
       - key: APP_USER_PASSWORD_HASH
+        sync: false
+      - key: INSTAGRAM_APP_ID
+        sync: false
+      - key: INSTAGRAM_APP_SECRET
+        sync: false
+      - key: INSTAGRAM_REDIRECT_URI
+        sync: false
+      - key: INSTAGRAM_OAUTH_SCOPES
+        value: instagram_business_basic,instagram_business_content_publish
+      - key: PREFER_SUPABASE_STORAGE
+        value: "true"
+      - key: VIDEO_RESOLUTION
+        value: 1080p
+      - key: VIDEO_CRF
+        value: "23"
+      - key: MONSTERLAB_API_KEY
         sync: false
       - key: YTDLP_COOKIES_PATH
         value: ""
@@ -46,6 +68,10 @@ services:
         fromDatabase:
           name: instagram-clipper-db
           property: connectionString
+      - key: DIRECT_URL
+        fromDatabase:
+          name: instagram-clipper-db
+          property: connectionString
       - key: SUPABASE_URL
         sync: false
       - key: SUPABASE_SERVICE_ROLE_KEY
@@ -56,9 +82,27 @@ services:
         sync: false
       - key: AUTH_SECRET
         sync: false
+      - key: APP_URL
+        sync: false
       - key: APP_USER_EMAIL
         value: admin@clipping.com
       - key: APP_USER_PASSWORD_HASH
+        sync: false
+      - key: INSTAGRAM_APP_ID
+        sync: false
+      - key: INSTAGRAM_APP_SECRET
+        sync: false
+      - key: INSTAGRAM_REDIRECT_URI
+        sync: false
+      - key: INSTAGRAM_OAUTH_SCOPES
+        value: instagram_business_basic,instagram_business_content_publish
+      - key: PREFER_SUPABASE_STORAGE
+        value: "true"
+      - key: VIDEO_RESOLUTION
+        value: 1080p
+      - key: VIDEO_CRF
+        value: "23"
+      - key: MONSTERLAB_API_KEY
         sync: false
       - key: YTDLP_COOKIES_PATH
         value: ""
